@@ -1,5 +1,6 @@
 Welcome to the shortcode-like-button-plugin wiki!
 
+**PHP**
 
 プラグイン情報:
 プラグイン情報（プラグインの名前、説明、バージョン、作者など）はプラグインファイルの冒頭に配置されています。
